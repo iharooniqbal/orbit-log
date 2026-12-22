@@ -1,0 +1,1 @@
+name: OrbitLog\non: [push]\njobs:\n  validate:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: test -f index.html
